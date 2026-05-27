@@ -1,2 +1,18 @@
-# hostgrid
-HostGrid is a modern web hosting and cloud infrastructure platform providing fast, secure, and scalable hosting solutions for developers, startups, businesses, and digital creators. We specialize in cloud hosting, VPS servers, domains, and high-performance infrastructure designed for reliability, security, and maximum uptime.
+# HostGrid 🚀
+
+Modern Web Hosting & Cloud Infrastructure Platform
+
+## Services
+
+* Cloud Hosting
+* VPS Servers
+* Web Hosting
+* Domain Services
+* DevOps Infrastructure
+* Enterprise Hosting
+
+## Mission
+
+Providing fast, secure, and scalable infrastructure for developers, startups, and businesses worldwide.
+
+🌐 Website: https://hostgrid.in
