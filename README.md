@@ -2,17 +2,31 @@
 
 Modern Web Hosting & Cloud Infrastructure Platform
 
-## Services
+## 🌐 About
+
+HostGrid provides fast, secure, and scalable hosting solutions for developers, startups, businesses, and digital creators worldwide.
+
+## ⚡ Services
 
 * Cloud Hosting
 * VPS Servers
-* Web Hosting
+* Shared Hosting
 * Domain Services
 * DevOps Infrastructure
 * Enterprise Hosting
 
-## Mission
+## 🔒 Features
 
-Providing fast, secure, and scalable infrastructure for developers, startups, and businesses worldwide.
+* High Performance Infrastructure
+* Secure Cloud Environment
+* 99.9% Uptime
+* Developer Friendly
+* Scalable Hosting Solutions
 
-🌐 Website: https://hostgrid.in
+## 🌍 Website
+
+https://hostgrid.in
+
+## 📧 Contact
+
+[support@hostgrid.in](mailto:support@hostgrid.in)
